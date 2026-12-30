@@ -38,6 +38,19 @@
 	      "Weather",
 	      "Cloud"
       ]
+    },
+    {
+      "id": "8fb82c26-d4e7-4074-bbdf-0e96b3f7eabe",
+      "name": "Power Outage Risk Monitor",
+      "category": "Utility",
+      "location": "https://raw.githubusercontent.com/mboisson/Hubitat-Power-Outage-Risk-Monitor/main/packageManifest.json",
+      "description": "Estimates 48-hour power outage risk on a virtual sensor from weather forecasts, Environment Canada spatial alerts, and Hydro-Quebec outage feeds",
+      "tags": [
+        "Weather",
+        "Monitoring",
+        "Cloud",
+        "Safety & Security"
+      ]
     }
   ]
 }
